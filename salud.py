@@ -325,14 +325,18 @@ def recolectar():
 
 
 def main(argv):
+    ruta = argv[argv.index("--salida") + 1] if "--salida" in argv else None
+    # Un resultado viejo nunca debe leerse como si fuera de esta corrida: si
+    # algo falla abajo, que no quede un salud.json de ayer diciendo «todo OK».
+    if ruta and os.path.exists(ruta):
+        os.remove(ruta)
     try:
         datos = recolectar()
-    except RuntimeError as e:
-        print("No se pudo leer el repo: %s" % e)
+    except Exception as e:
+        print("No se pudo revisar la tienda: %s" % e)
         return 2
     s = resumen(correr(datos))
-    if "--salida" in argv:
-        ruta = argv[argv.index("--salida") + 1]
+    if ruta:
         os.makedirs(os.path.dirname(os.path.abspath(ruta)), exist_ok=True)
         with open(ruta, "w", encoding="utf-8") as f:
             json.dump(s, f, ensure_ascii=False, indent=2)

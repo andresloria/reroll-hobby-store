@@ -21,7 +21,8 @@ en español con voseo tico, qué está mal y qué tiene que hacer.
 1. Desde la raíz del repo:
    `python salud.py --salida reportes/_tmp/salud.json`
    Sale con código 1 si hay algún rojo: eso es el resultado, no un error del script.
-   Si sale con código 2, no pudo leer el repo: decilo y pará.
+   Si sale con código 2, no pudo revisar (imprime por qué): decilo y pará. En ese
+   caso el script ya borró el `salud.json` viejo; **no** informes ningún resultado.
 2. Respondé con:
    - Una línea: «🟢 N de 13 en orden», o los rojos primero.
    - Por cada 🔴 y 🟡: qué es y qué tiene que hacer Andrés, concreto (dónde clicar).

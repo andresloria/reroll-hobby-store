@@ -270,8 +270,14 @@ def main(argv=None):
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--salida")
     a = ap.parse_args(argv)
-
-    filas = leer_csv(a.csv)
+    # un resumen viejo nunca debe leerse como si fuera de esta corrida
+    if a.salida and os.path.exists(a.salida):
+        os.remove(a.salida)
+    try:
+        filas = leer_csv(a.csv)
+    except (OSError, ValueError) as e:
+        print("No se pudo leer %s (¿corrió check_precios.py?): %s" % (a.csv, e))
+        return 2
     stock = _leer(os.path.join(ROOT, "data", "stock.json")) or {}
     productos = _leer(os.path.join(ROOT, "productos.json")) or []
     out = resumir(filas, stock, productos, fechas_de_sets(filas), dt.date.today())

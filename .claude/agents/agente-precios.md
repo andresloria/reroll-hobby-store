@@ -20,6 +20,8 @@ con voseo tico, qué conviene actualizar.
 1. `python check_precios.py` — tarda ~6 minutos; usá un timeout de 600000 ms.
    Escribe `reporte_precios.csv`.
 2. `python precios_resumen.py --vivo --salida reportes/_tmp/precios.json`
+   Si sale con código 2, el paso 1 no dejó el CSV (imprime por qué): decilo y pará,
+   sin informar precios.
 3. Leé `reportes/_tmp/precios.json` y revisá:
    - `csv_minutos`: si es mayor a 15, el paso 1 no corrió bien; decilo.
    - `verificar`: si alguna tiene `coincide: false`, decí cuál, qué dice el reporte y

@@ -129,5 +129,18 @@ class TestGrupoDeSet(unittest.TestCase):
         self.assertIsNone(P.grupo_de_set("Nada Que Ver", self.GS))
 
 
+class TestMain(unittest.TestCase):
+    def test_sin_csv_borra_la_salida_vieja_y_sale_con_2(self):
+        import os
+        import tempfile
+        d = tempfile.mkdtemp()
+        salida = os.path.join(d, "precios.json")
+        with open(salida, "w", encoding="utf-8") as f:
+            f.write("{}")
+        codigo = P.main(["--csv", os.path.join(d, "no-existe.csv"), "--salida", salida])
+        self.assertEqual(codigo, 2)
+        self.assertFalse(os.path.exists(salida))
+
+
 if __name__ == "__main__":
     unittest.main()

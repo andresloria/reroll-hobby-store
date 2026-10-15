@@ -219,5 +219,20 @@ class TestCorrer(unittest.TestCase):
         self.assertEqual(s["detalle"][1]["nombre"], "Repo privado")
 
 
+class TestMain(unittest.TestCase):
+    def test_si_falla_borra_la_salida_vieja_y_sale_con_2(self):
+        import os
+        import tempfile
+        from unittest import mock
+        d = tempfile.mkdtemp()
+        salida = os.path.join(d, "salud.json")
+        with open(salida, "w", encoding="utf-8") as f:
+            f.write('{"viejo": true}')
+        with mock.patch.object(S, "recolectar", side_effect=AttributeError("CARTA_JS_V no encontrado")):
+            codigo = S.main(["--salida", salida])
+        self.assertEqual(codigo, 2)
+        self.assertFalse(os.path.exists(salida))   # un resultado viejo nunca se lee como nuevo
+
+
 if __name__ == "__main__":
     unittest.main()

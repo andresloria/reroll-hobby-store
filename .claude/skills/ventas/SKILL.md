@@ -46,6 +46,11 @@ disable-model-invocation: true
    lo que más vendió, y los pedidos (pendientes, vencidos). Si no hubo caja, decilo
    claramente. Si `sin_anotar` no está vacío, listalo y **ofrecé** anotarlo.
 9. **Solo si Andrés acepta anotar un pedido:**
+   - **Antes de escribir, pedile que cierre toda pestaña del panel (`admin.html`) que
+     tenga abierta, y esperá a que confirme.** Esa pestaña guarda su propia copia de
+     la caja en memoria: la próxima vez que él anote o borre algo ahí, **pisaría lo que
+     agregás** y repetiría los números de venta (y borrar una borraría las dos).
+     `tabs_context_mcp` NO ve sus pestañas, solo las tuyas: hay que preguntarle.
    - `python ventas.py --anotar R-XXXX` → imprime las entradas exactas que habría
      puesto el ✓ del panel.
    - Abrí el panel en Chrome y corré con `javascript_tool`, reemplazando `NUEVAS` y
@@ -66,4 +71,6 @@ disable-model-invocation: true
        return antes + ' → ' + s.length + ' entradas';
      })()
      ```
-   - Confirmale a Andrés cuántas entradas y cuánta plata se agregaron, y cerrá la pestaña.
+   - Recargá tu pestaña y volvé a leer la cantidad de entradas, para confirmar que
+     quedaron. Decile a Andrés cuántas entradas y cuánta plata se agregaron, y que
+     **recién ahora** abra el panel. Cerrá la pestaña.

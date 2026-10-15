@@ -9,7 +9,8 @@ disable-model-invocation: true
 1. `git status --short`: si `productos.json` o `data/stock.json` tienen cambios sin
    commitear, avisale a Andrés y pará.
 2. `git pull --ff-only origin main`
-3. `mkdir -p reportes/_tmp`
+3. `mkdir -p reportes/_tmp && rm -f reportes/_tmp/precios.json` — un resumen viejo
+   nunca debe presentarse como de esta corrida.
 4. Lanzá el subagente `agente-precios` (herramienta Agent,
    `subagent_type: "agente-precios"`, `run_in_background: false`) con el prompt:
    «Revisá los precios. El repo ya está actualizado; no corras git ni --aplicar.»
