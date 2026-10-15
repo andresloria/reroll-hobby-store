@@ -33,6 +33,29 @@ Tienda TCG (Cartago, Costa Rica) de **Andrés** (`andresloria`). Vende singles +
 - **`SESSIONS.md`** — bitácora legible de todas las sesiones (backup histórico). Actualizar al cerrar una tanda de trabajo.
 - **`EXPANSIONES.md`** — **playbook para agregar una expansión nueva** (TCGCSV → catálogo → productos.json a stock 0 → fichas → integridad → precios → push). Probado con Vendetta.
 
+## Agentes (comandos que Andrés llama a mano)
+
+Diseño: `docs/superpowers/specs/2026-10-14-agentes-reroll-design.md`.
+
+| Comando | Qué hace |
+|---|---|
+| `/precios` | revisa precios de Riftbound y One Piece; aplica y publica solo tras «actualiza» |
+| `/salud` | 13 chequeos de producción, cada uno nacido de un incidente real |
+| `/ventas` | lee la caja del panel en Chrome, la respalda y arma las métricas |
+| `/reporte` | corre los tres y guarda el reporte en `reportes/AAAA-MM-DD.md` |
+
+- **Scripts con pruebas:** `salud.py`, `ventas.py`, `precios_resumen.py`, `reportes.py`.
+  Correr `python -m unittest test_salud test_ventas test_precios_resumen test_reportes`
+  después de tocarlos.
+- **`reportes/` va en `.gitignore`**: tiene montos de la caja y el repo es público.
+- **Los agentes no corren git:** la skill actualiza el repo antes de lanzarlos.
+- **`salud.py` lee `origin/main` con `git show`**: hay que hacer `git fetch` antes.
+- **Ventas (transacción):** todas las entradas de un `Pedido web R-XXXX` son UNA venta;
+  cada entrada directa es una. El valor del inventario se calcula igual que el panel.
+- **`.claude/agents/` y `.claude/skills/` se versionan**; el resto de `.claude/` (settings.local.json, launch.json) sigue ignorado.
+- **Los agentes y comandos nuevos cargan al abrir una sesión**: no aparecen en la sesión que los creó.
+- **Claude in Chrome: `javascript_tool` corta las respuestas en ~1.000 caracteres.** Para leer algo largo (la caja), ponerlo en la página y leerlo con `get_page_text`, verificando con una huella SHA-256.
+
 ## Build / deploy
 - **Local:** `python -m http.server 5500` (o las herramientas de preview).
 - **Producción:** Vercel auto-deploy al hacer `git push origin main` (~1 min). Repo: `github.com/andresloria/reroll-hobby-store`. Credenciales de git cacheadas en la PC (push directo funciona).

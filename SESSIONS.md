@@ -8,6 +8,16 @@ Repo: `github.com/andresloria/reroll-hobby-store` · LIVE en rerollhobbystore.co
 
 ---
 
+## 2026-10-14 (22) — Agentes: /precios, /salud, /ventas y /reporte
+- **Cuatro comandos que Andrés llama a mano** (no hay programación automática, por decisión suya). Diseño en `docs/superpowers/specs/2026-10-14-agentes-reroll-design.md`, plan en `docs/superpowers/plans/2026-10-14-agentes-reroll.md`.
+- **Lo mecánico en scripts con pruebas** (`salud.py`, `ventas.py`, `precios_resumen.py`, `reportes.py`, 89 pruebas con `unittest`); el criterio en dos subagentes (`agente-salud`, `agente-precios`) que corren en paralelo.
+- **`/salud`:** 13 chequeos, cada uno por un incidente real — el token vencido del 6 de agosto, el build roto por `maxDuration`, el stock que quedó «ilimitado», el caché que sirvió una `carta.js` vieja.
+- **`/ventas`:** lee la caja del `localStorage` del Chrome de Andrés (con `get_page_text` y huella SHA-256: `javascript_tool` corta a ~1.000 caracteres), **la respalda** en `reportes/` cada vez (antes vivía en un solo navegador), y detecta pedidos confirmados que faltan en la caja (pasó dos veces: ₡30.500 y ₡28.100).
+- **`/reporte`:** guarda historial en `reportes/` (ignorado por git) y compara contra el anterior.
+- **Tokens sin vencimiento:** `reroll-pedidos` se regeneró con «No expiration». En el camino, `GITHUB_TOKEN` no llegó a guardarse en Vercel y la API dio 401 hasta que se pegó bien.
+- **Pendiente de Andrés:** pasar el repo a privado (tiene datos de clientes en el historial), regenerar `Reroll panel` sin vencimiento, borrar `reroll deploy`.
+- **`.claude/` estaba ignorado entero** en `.gitignore`: se liberaron solo `agents/` y `skills/`, para versionarlos sin subir la configuración local.
+
 ## 2026-08-22 (21) — One Piece completo y el stock fuera de productos.json
 - **📦 One Piece pasó de 16 a TODOS sus sets: 2.903 → 6.797 cartas.** Primero los que faltaban de verdad — **EB01/EB02/EB03** (Extra Boosters, 285) y **OP17: The World's Strongest Warriors** (169) — y después las 3.714 restantes: 1.200 promocionales, 700 de Premium Booster, 39 mazos de inicio y las cartas de evento/torneo. Todas a **stock 0** (Andrés las sube desde el panel). Catálogo total: 3.920 → **8.088 cartas**, con ficha propia cada una y **0 slugs de fichas ya publicadas cambiados**.
   - `make_catalogo.py`: se agregaron OP17 y EB01-03 a `OP_SET_CODES`, más `OP_SET_NAMES` para que el Extra Booster no quedara "EB02: Extra Booster: …".
