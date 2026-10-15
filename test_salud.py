@@ -72,5 +72,117 @@ class TestFoils(unittest.TestCase):
         self.assertEqual(r["nivel"], S.VERDE)
 
 
+class TestPedidosVencidos(unittest.TestCase):
+    H = 3600 * 1000
+
+    def test_47h_no_esta_vencido(self):
+        r = S.chequear_pedidos_vencidos([{"id": "R-1", "estado": "pendiente", "ts": 0}],
+                                        ahora_ms=47 * self.H)
+        self.assertEqual(r["nivel"], S.VERDE)
+
+    def test_49h_esta_vencido(self):
+        r = S.chequear_pedidos_vencidos([{"id": "R-1", "estado": "pendiente", "ts": 0}],
+                                        ahora_ms=49 * self.H)
+        self.assertEqual(r["nivel"], S.AMARILLO)
+        self.assertIn("R-1", r["detalle"])
+
+    def test_confirmado_viejo_no_cuenta(self):
+        r = S.chequear_pedidos_vencidos([{"id": "R-1", "estado": "confirmado", "ts": 0}],
+                                        ahora_ms=999 * self.H)
+        self.assertEqual(r["nivel"], S.VERDE)
+
+
+class TestCacheBusting(unittest.TestCase):
+    IDX = '<link href="css/styles.css?v=79"><script src="js/app.js?v=79"></script>'
+    FICHA = '<script src="../js/carta.js?v=8"></script>'
+
+    def test_alineado_es_verde(self):
+        r = S.chequear_cache_busting(self.IDX, self.IDX, 8, self.FICHA)
+        self.assertEqual(r["nivel"], S.VERDE)
+
+    def test_index_y_juego_distintos_es_amarillo(self):
+        juego = self.IDX.replace("79", "78")
+        r = S.chequear_cache_busting(self.IDX, juego, 8, self.FICHA)
+        self.assertEqual(r["nivel"], S.AMARILLO)
+
+    def test_carta_js_desalineado_es_amarillo(self):
+        r = S.chequear_cache_busting(self.IDX, self.IDX, 9, self.FICHA)
+        self.assertEqual(r["nivel"], S.AMARILLO)
+        self.assertIn("CARTA_JS_V", r["detalle"])
+
+
+class TestCobertura(unittest.TestCase):
+    def test_completa_es_verde(self):
+        r = S.chequear_cobertura([{"id": 1}], {"1": {"slug": "x"}}, {"1": [0, None]})
+        self.assertEqual(r["nivel"], S.VERDE)
+
+    def test_sin_ficha_es_amarillo(self):
+        r = S.chequear_cobertura([{"id": 1}], {}, {"1": [0, None]})
+        self.assertEqual(r["nivel"], S.AMARILLO)
+        self.assertIn("sin ficha", r["detalle"])
+
+    def test_huerfana_es_amarillo(self):
+        r = S.chequear_cobertura([{"id": 1}], {"1": {}}, {"1": [0, None], "9": [1, None]})
+        self.assertEqual(r["nivel"], S.AMARILLO)
+        self.assertIn("huérfanas", r["detalle"])
+
+
+class TestProductosSinStock(unittest.TestCase):
+    def test_con_campo_stock_es_amarillo(self):
+        self.assertEqual(S.chequear_productos_sin_stock([{"id": 1, "stock": 3}])["nivel"], S.AMARILLO)
+
+    def test_sin_campo_es_verde(self):
+        self.assertEqual(S.chequear_productos_sin_stock([{"id": 1}])["nivel"], S.VERDE)
+
+
+class TestPaginas(unittest.TestCase):
+    OK = {"Inicio": 200, "Catálogo": 200, "Panel": 200, "Ficha": 200,
+          "Sitemap": 200, "Robots": 200, "404": 404}
+
+    def test_todas_bien_es_verde(self):
+        self.assertEqual(S.chequear_paginas(dict(self.OK))["nivel"], S.VERDE)
+
+    def test_panel_caido_es_amarillo(self):
+        self.assertEqual(S.chequear_paginas(dict(self.OK, Panel=500))["nivel"], S.AMARILLO)
+
+    def test_inicio_caido_es_rojo(self):
+        self.assertEqual(S.chequear_paginas(dict(self.OK, Inicio=0))["nivel"], S.ROJO)
+
+    def test_404_que_devuelve_200_es_amarillo(self):
+        r = S.chequear_paginas(dict(self.OK, **{"404": 200}))
+        self.assertEqual(r["nivel"], S.AMARILLO)
+
+
+class TestPreciosEIds(unittest.TestCase):
+    def test_precio_cero_es_amarillo(self):
+        self.assertEqual(S.chequear_precios([{"id": 1, "price": 0}])["nivel"], S.AMARILLO)
+
+    def test_foil_cero_es_amarillo(self):
+        r = S.chequear_precios([{"id": 1, "price": 100, "foil": 0}])
+        self.assertEqual(r["nivel"], S.AMARILLO)
+
+    def test_precios_bien_es_verde(self):
+        r = S.chequear_precios([{"id": 1, "price": 100, "foil": 200}])
+        self.assertEqual(r["nivel"], S.VERDE)
+
+    def test_ids_repetidos_es_amarillo(self):
+        self.assertEqual(S.chequear_ids([{"id": 1}, {"id": 1}])["nivel"], S.AMARILLO)
+
+    def test_ids_unicos_es_verde(self):
+        self.assertEqual(S.chequear_ids([{"id": 1}, {"id": 2}])["nivel"], S.VERDE)
+
+
+class TestRepo(unittest.TestCase):
+    def test_404_es_privado(self):
+        self.assertEqual(S.chequear_repo_privado(404, None)["nivel"], S.VERDE)
+
+    def test_publico_es_amarillo(self):
+        r = S.chequear_repo_privado(200, {"private": False})
+        self.assertEqual(r["nivel"], S.AMARILLO)
+
+    def test_sin_respuesta_es_amarillo(self):
+        self.assertEqual(S.chequear_repo_privado(0, None)["nivel"], S.AMARILLO)
+
+
 if __name__ == "__main__":
     unittest.main()
