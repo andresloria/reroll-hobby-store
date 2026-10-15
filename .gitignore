@@ -10,7 +10,10 @@ assets/arts/Pokemon.jpeg
 assets/arts/Riftbound.jpg
 
 # Config local del editor / herramientas
-.claude/
+.claude/*
+# los agentes y comandos del proyecto SÍ se versionan; settings.local.json y launch.json no
+!.claude/agents/
+!.claude/skills/
 
 # Sistema operativo
 .DS_Store
