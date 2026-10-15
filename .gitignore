@@ -55,3 +55,6 @@ productos_backup_rb_mercado.json
 productos_backup_foils.json
 productos_backup_manual.json
 productos_backup_stock_manual.json
+
+# historial de /reporte y respaldos de la caja: tienen montos, nunca al repo
+reportes/

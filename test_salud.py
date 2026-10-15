@@ -184,5 +184,40 @@ class TestRepo(unittest.TestCase):
         self.assertEqual(S.chequear_repo_privado(0, None)["nivel"], S.AMARILLO)
 
 
+class TestCorrer(unittest.TestCase):
+    def datos(self, **cambios):
+        d = {
+            "reservas": {"reservas": {}, "ts": 1},
+            "prod": {"productos": [{"id": 1, "price": 100}], "stock": {"1": [2, None]}},
+            "origen": {"productos": [{"id": 1, "price": 100}], "stock": {"1": [2, None]}},
+            "minutos_commit": 30,
+            "productos": [{"id": 1, "price": 100}],
+            "stock": {"1": [2, None]},
+            "cartas": {"1": {"slug": "carta-1"}},
+            "pedidos": [],
+            "ahora_ms": 0,
+            "index_html": "app.js?v=79",
+            "juego_html": "app.js?v=79",
+            "carta_js_v": 8,
+            "ficha_html": "carta.js?v=8",
+            "paginas": {"Inicio": 200, "Catálogo": 200, "Panel": 200, "Ficha": 200,
+                        "Sitemap": 200, "Robots": 200, "404": 404},
+            "repo": (404, None),
+        }
+        d.update(cambios)
+        return d
+
+    def test_todo_sano(self):
+        s = S.resumen(S.correr(self.datos()))
+        self.assertEqual((s["rojos"], s["amarillos"], s["verdes"]), (0, 0, 13))
+
+    def test_rojos_primero(self):
+        malo = {"reservas": {}, "err": "github list 401"}
+        s = S.resumen(S.correr(self.datos(reservas=malo, repo=(200, {"private": False}))))
+        self.assertEqual((s["rojos"], s["amarillos"]), (1, 1))
+        self.assertEqual(s["detalle"][0]["nombre"], "Token de GitHub")
+        self.assertEqual(s["detalle"][1]["nombre"], "Repo privado")
+
+
 if __name__ == "__main__":
     unittest.main()

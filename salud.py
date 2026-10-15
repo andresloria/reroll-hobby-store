@@ -215,3 +215,135 @@ def chequear_repo_privado(status, cuerpo):
             return res(nombre, VERDE, "el repo es privado")
         return res(nombre, AMARILLO, "el repo sigue público")
     return res(nombre, AMARILLO, "no se pudo verificar (HTTP %s)" % (status or "sin respuesta"))
+
+
+# ============================ composición ============================
+
+ORDEN = {ROJO: 0, AMARILLO: 1, VERDE: 2}
+EMOJI = {ROJO: "🔴", AMARILLO: "🟡", VERDE: "🟢"}
+
+
+def correr(d):
+    """d = datos ya leídos (ver recolectar). Devuelve los resultados, rojos primero."""
+    r = [
+        chequear_token(d["reservas"]),
+        chequear_deploy(d["prod"], d["origen"], d["minutos_commit"]),
+        chequear_stock_ilimitado(d["stock"]),
+        chequear_stock_negativo(d["stock"]),
+        chequear_foils_sin_stockf(d["productos"], d["stock"]),
+        chequear_pedidos_vencidos(d["pedidos"], d["ahora_ms"]),
+        chequear_cache_busting(d["index_html"], d["juego_html"], d["carta_js_v"], d["ficha_html"]),
+        chequear_cobertura(d["productos"], d["cartas"], d["stock"]),
+        chequear_productos_sin_stock(d["productos"]),
+        chequear_paginas(d["paginas"]),
+        chequear_precios(d["productos"]),
+        chequear_ids(d["productos"]),
+        chequear_repo_privado(*d["repo"]),
+    ]
+    return sorted(r, key=lambda x: ORDEN[x["nivel"]])   # sorted es estable
+
+
+def resumen(resultados):
+    def cuenta(n):
+        return sum(1 for x in resultados if x["nivel"] == n)
+    return {"rojos": cuenta(ROJO), "amarillos": cuenta(AMARILLO),
+            "verdes": cuenta(VERDE), "detalle": resultados}
+
+
+# ============================ lectura (red y git) ============================
+
+SITIO = "https://rerollhobbystore.com"
+REPO_API = "https://api.github.com/repos/andresloria/reroll-hobby-store"
+REF = "origin/main"
+
+
+def _get(url, como_json=True):
+    """(status, cuerpo). status 0 = sin respuesta. Un reintento ante error de
+    red, y siempre una pausa: nunca en ráfaga."""
+    for intento in range(2):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "reroll-salud/1.0"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                crudo = r.read()
+                cuerpo = json.loads(crudo) if como_json else crudo.decode("utf-8", "replace")
+                return r.status, cuerpo
+        except urllib.error.HTTPError as e:
+            return e.code, None
+        except Exception:
+            if intento == 1:
+                return 0, None
+            time.sleep(3)
+        finally:
+            time.sleep(0.3)
+    return 0, None
+
+
+def _git_show(ruta):
+    r = subprocess.run(["git", "show", "%s:%s" % (REF, ruta)], cwd=ROOT, capture_output=True)
+    if r.returncode != 0:
+        raise RuntimeError("git show %s:%s falló — ¿corriste git fetch?" % (REF, ruta))
+    return r.stdout.decode("utf-8")
+
+
+def recolectar():
+    """Todo se lee de origin/main (no de tus archivos) y de producción."""
+    def jg(ruta):
+        return json.loads(_git_show(ruta))
+
+    productos = jg("productos.json")
+    stock = jg("data/stock.json")
+    cartas = jg("cartas.json")
+    pedidos = jg("data/pedidos.json").get("pedidos", [])
+    carta_js_v = int(re.search(r"^CARTA_JS_V\s*=\s*(\d+)", _git_show("make_cartas.py"), re.M).group(1))
+    slug = cartas[random.choice(list(cartas))]["slug"]
+    ct = subprocess.run(["git", "log", "-1", "--format=%ct", REF], cwd=ROOT,
+                        capture_output=True, text=True).stdout.strip()
+    minutos = (time.time() - int(ct)) / 60 if ct else 999
+
+    _, reservas = _get(SITIO + "/api/reservas")
+    _, prod_productos = _get(SITIO + "/productos.json")
+    _, prod_stock = _get(SITIO + "/data/stock.json")
+    paginas = {}
+    for nombre, ruta in (("Inicio", "/"), ("Catálogo", "/juego.html?g=Riftbound"),
+                         ("Panel", "/admin.html"), ("Ficha", "/carta/%s.html" % slug),
+                         ("Sitemap", "/sitemap.xml"), ("Robots", "/robots.txt"),
+                         ("404", "/esta-pagina-no-existe-salud")):
+        paginas[nombre], _ = _get(SITIO + ruta, como_json=False)
+    repo = _get(REPO_API)
+
+    return {
+        "reservas": reservas,
+        "prod": {"productos": prod_productos, "stock": prod_stock},
+        "origen": {"productos": productos, "stock": stock},
+        "minutos_commit": minutos,
+        "productos": productos, "stock": stock, "cartas": cartas, "pedidos": pedidos,
+        "ahora_ms": int(time.time() * 1000),
+        "index_html": _git_show("index.html"), "juego_html": _git_show("juego.html"),
+        "carta_js_v": carta_js_v, "ficha_html": _git_show("carta/%s.html" % slug),
+        "paginas": paginas, "repo": repo,
+    }
+
+
+def main(argv):
+    try:
+        datos = recolectar()
+    except RuntimeError as e:
+        print("No se pudo leer el repo: %s" % e)
+        return 2
+    s = resumen(correr(datos))
+    if "--salida" in argv:
+        ruta = argv[argv.index("--salida") + 1]
+        os.makedirs(os.path.dirname(os.path.abspath(ruta)), exist_ok=True)
+        with open(ruta, "w", encoding="utf-8") as f:
+            json.dump(s, f, ensure_ascii=False, indent=2)
+    if "--json" in argv:
+        print(json.dumps(s, ensure_ascii=False, indent=2))
+    else:
+        print("Salud de la tienda: %d de %d en orden\n" % (s["verdes"], len(s["detalle"])))
+        for x in s["detalle"]:
+            print("%s %-26s %s" % (EMOJI[x["nivel"]], x["nombre"], x["detalle"]))
+    return 1 if s["rojos"] else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
