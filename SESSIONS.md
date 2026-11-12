@@ -8,6 +8,13 @@ Repo: `github.com/andresloria/reroll-hobby-store` · LIVE en rerollhobbystore.co
 
 ---
 
+## 2026-11-12 (23) — Precios al mercado + EB05
+- **Precios:** primera corrida con el `agente-precios`. 3.057 cambios (One Piece 2.673, Riftbound 384); neto en el inventario con stock −₡7.700. Marco (SP) y Hibari (Treasure Cup) no coincidían con TCGplayer en vivo → se les puso el precio en vivo (₡625.000 y ₡140.000).
+- **EB05: One Piece Heroines Edition Vol. 2** (salió 2026-10-30): 98 cartas a stock 0 con fichas. No existe EB04 en TCGplayer. 41 cartas quedan en ₡100 y es correcto (valen $0,04–0,18 en vivo).
+- ⚠️ **El caché de `make_catalogo.py` guarda la lista de sets Y los productos de cada set.** Para un set nuevo hay que borrar `catalogo/_cache/<juego>_groups.json` **y** `catalogo/_cache/<juego>_<groupId>_*` si el set ya se había bajado en preventa (EB05 estaba guardado con solo 4 sellados).
+- **119 foils ≤ precio normal** (93 venían de antes) → foil = normal + ₡100, regla de EXPANSIONES.md §4.
+- Se subieron también los 13 commits de los agentes. OP18 (*The Dominance of God*) quedó en el catálogo del panel, pero está en preventa hasta el 2026-11-20: no se agregó al inventario.
+
 ## 2026-10-14 (22) — Agentes: /precios, /salud, /ventas y /reporte
 - **Cuatro comandos que Andrés llama a mano** (no hay programación automática, por decisión suya). Diseño en `docs/superpowers/specs/2026-10-14-agentes-reroll-design.md`, plan en `docs/superpowers/plans/2026-10-14-agentes-reroll.md`.
 - **Lo mecánico en scripts con pruebas** (`salud.py`, `ventas.py`, `precios_resumen.py`, `reportes.py`, 89 pruebas con `unittest`); el criterio en dos subagentes (`agente-salud`, `agente-precios`) que corren en paralelo.
