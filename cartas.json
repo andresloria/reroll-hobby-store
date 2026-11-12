@@ -375175,5 +375175,4657 @@
 ]
 ]
 }
+},
+"8094": {
+"slug": "nami-op01-016-sp",
+"number": "OP01-016",
+"code": "OP01-016",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Look at 5 cards from the top of your deck; reveal up to 1 {Straw Hat Crew} type Character card other than <b class=\"fx-kw\">[Nami]</b> and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"2000"
+],
+[
+"Subtipos",
+"Straw Hat Crew"
+],
+[
+"N.º",
+"OP01-016"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8095": {
+"slug": "nico-robin-016-sp",
+"number": "EB05-016",
+"code": "EB05-016",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Your Turn]</b> <b class=\"fx-kw\">[On Play]</b> Play up to 1 Character card with a cost of 5 or less and the &quot;Wisdom&quot; attribute from your hand.<br><br><b class=\"fx-kw\">[Trigger]</b> Rest up to 1 of your opponent&#x27;s Characters with a cost of 6 or less.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"6"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Straw Hat Crew"
+],
+[
+"N.º",
+"EB05-016"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8096": {
+"slug": "nico-robin-010",
+"number": "EB05-010",
+"code": "EB05-010",
+"type": "Leader",
+"rarity": "L",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Once Per Turn]</b> When one of your Characters with the &quot;Wisdom&quot; attribute and without <b class=\"fx-kw\">[Blocker]</b> is K.O.&#x27;d, add up to 1 card from the top of your deck to the top of your Life cards.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">[Once Per Turn]</b> Set up to 1 of your Characters with the &quot;Wisdom&quot; attribute and 6000 power or less as active.",
+"at": [
+[
+"Tipo",
+"Leader"
+],
+[
+"Rareza",
+"L"
+],
+[
+"Color",
+"Green;Yellow"
+],
+[
+"Vida",
+"4"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Straw Hat Crew"
+],
+[
+"N.º",
+"EB05-010"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8097": {
+"slug": "nico-olvia-3",
+"number": "EB05-056",
+"code": "EB05-056",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">You may trash 1 card with a Trigger from your hand:</b> If your Leader is <b class=\"fx-kw\">[Nico Robin]</b>, draw 2 cards.<br><br><b class=\"fx-kw\">[Trigger]</b> Play this card.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"Ohara"
+],
+[
+"N.º",
+"EB05-056"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8098": {
+"slug": "shinobu-4",
+"number": "EB05-042",
+"code": "EB05-042",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Draw 2 cards and trash 2 cards from your hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Black"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Land of Wano"
+],
+[
+"N.º",
+"EB05-042"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8099": {
+"slug": "tsuru-7",
+"number": "EB05-036",
+"code": "EB05-036",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> If your Leader has the {Navy} type, draw 1 card, and add up to 1 DON!! card as rested from your DON!! deck.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Purple"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"Navy"
+],
+[
+"N.º",
+"EB05-036"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8100": {
+"slug": "osome",
+"number": "EB05-023",
+"code": "EB05-023",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">You may trash 2 Events from your hand:</b> Draw 3 cards.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"Land of Wano"
+],
+[
+"N.º",
+"EB05-023"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8101": {
+"slug": "shirley-4",
+"number": "EB05-013",
+"code": "EB05-013",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Your Opponent&#x27;s Attack]</b> <b class=\"fx-kw\">[Once Per Turn]</b> <b class=\"fx-kw\">You may rest 1 of your DON!! cards:</b> Your {Fish-Man} or {Merfolk} type Leader gains +2000 power during this battle.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"3"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"4000"
+],
+[
+"Subtipos",
+"Merfolk;Fish-Man Island"
+],
+[
+"N.º",
+"EB05-013"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8102": {
+"slug": "monet-9",
+"number": "EB05-007",
+"code": "EB05-007",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">You may reveal a total of 3 Event or {Punk Hazard} type cards from your hand:</b> Draw 1 card.<br><br><b class=\"fx-kw\">[End of Your Turn]</b> This Character gains +5000 power until the end of your opponent&#x27;s next End Phase.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"1000"
+],
+[
+"Subtipos",
+"Donquixote Pirates;Punk Hazard"
+],
+[
+"N.º",
+"EB05-007"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8103": {
+"slug": "charlotte-brulee-9",
+"number": "EB05-054",
+"code": "EB05-054",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Trigger]</b> Play up to 2 {Big Mom Pirates} type Character cards with 4000 power from your hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"3"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"4000"
+],
+[
+"Subtipos",
+"Big Mom Pirates"
+],
+[
+"N.º",
+"EB05-054"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8104": {
+"slug": "ms-monday-2",
+"number": "EB05-045",
+"code": "EB05-045",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> K.O. up to 1 of your Characters with a type including &quot;Baroque Works&quot;.<br><br><b class=\"fx-kw\">[On K.O.]</b> Look at 3 cards from the top of your deck; reveal up to 1 card with a type including &quot;Baroque Works&quot; and add it to your hand. Then, trash the rest.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Black"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Strike"
+],
+[
+"Power",
+"3000"
+],
+[
+"Subtipos",
+"Baroque Works"
+],
+[
+"N.º",
+"EB05-045"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8105": {
+"slug": "speed-2",
+"number": "EB05-035",
+"code": "EB05-035",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">DON!! -1:</b> Look at 5 cards from the top of your deck; reveal up to 2 {SMILE} type cards and add them to your hand, then place the rest at the bottom of your deck in any order. Then, play up to 2 {SMILE} type Character cards with 5000 power or less from your hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Purple"
+],
+[
+"Costo",
+"6"
+],
+[
+"Atributo",
+"Strike"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Animal Kingdom Pirates;SMILE"
+],
+[
+"N.º",
+"EB05-035"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8106": {
+"slug": "domino-3",
+"number": "EB05-025",
+"code": "EB05-025",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Look at 3 cards from the top of your deck; reveal up to 1 {Impel Down} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.<br><br><b class=\"fx-kw\">[Trigger]</b> Activate this card&#x27;s <b class=\"fx-kw\">[On Play]</b> effect.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"3000"
+],
+[
+"Subtipos",
+"Impel Down"
+],
+[
+"N.º",
+"EB05-025"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8107": {
+"slug": "otohime-3",
+"number": "EB05-011",
+"code": "EB05-011",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">If your Leader is <b class=\"fx-kw\">[Shirahoshi]</b>, you may turn 1 card from the top of your Life cards face-down:</b> Rest up to 1 of your opponent&#x27;s Characters with a cost of 5 or less.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"Merfolk;Fish-Man Island"
+],
+[
+"N.º",
+"EB05-011"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8108": {
+"slug": "belo-betty-6",
+"number": "EB05-005",
+"code": "EB05-005",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Up to 3 of your Characters with both the {Revolutionary Army} type and a <b class=\"fx-kw\">[Trigger]</b> gain +2000 power during this turn.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">You may trash this Character:</b> Give up to 1 of your opponent&#x27;s Characters -2000 power during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"3000"
+],
+[
+"Subtipos",
+"Revolutionary Army"
+],
+[
+"N.º",
+"EB05-005"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8109": {
+"slug": "ahiru",
+"number": "EB05-051",
+"code": "EB05-051",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Rest up to 1 of your opponent&#x27;s Characters with a cost equal to or less than the total of your and your opponent&#x27;s Life cards.<br><br><b class=\"fx-kw\">[Trigger]</b> Play this card.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"3"
+],
+[
+"Atributo",
+"Ranged"
+],
+[
+"Power",
+"4000"
+],
+[
+"Subtipos",
+"Revolutionary Army"
+],
+[
+"N.º",
+"EB05-051"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8110": {
+"slug": "russian",
+"number": "EB05-038",
+"code": "EB05-038",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Up to 1 of your <b class=\"fx-kw\">[Senor Pink]</b> cards gains +3000 power during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Purple"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"Senor Pink&#x27;s Wife"
+],
+[
+"N.º",
+"EB05-038"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8111": {
+"slug": "octopako",
+"number": "EB05-022",
+"code": "EB05-022",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On K.O.]</b> Draw 2 cards.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"2000"
+],
+[
+"Subtipos",
+"Fish-Man;Fish-Man Island"
+],
+[
+"N.º",
+"EB05-022"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8112": {
+"slug": "mermaid-cafe-dancers",
+"number": "EB05-017",
+"code": "EB05-017",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Your Opponent&#x27;s Attack]</b> <b class=\"fx-kw\">You may rest 1 of your DON!! cards and trash this Character:</b> Your {Fish-Man} or {Merfolk} type Leader gains +4000 power during this battle.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"Merfolk;Fish-Man Island"
+],
+[
+"N.º",
+"EB05-017"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8113": {
+"slug": "doll-4",
+"number": "EB05-002",
+"code": "EB05-002",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Look at 5 cards from the top of your deck; reveal up to 2 {Navy} type cards with a cost of 2 or more and add them to your hand, then place the rest at the bottom of your deck in any order. Then, trash 1 card from your hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Strike"
+],
+[
+"Power",
+"2000"
+],
+[
+"Subtipos",
+"Navy"
+],
+[
+"N.º",
+"EB05-002"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8114": {
+"slug": "ripley",
+"number": "EB05-047",
+"code": "EB05-047",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "This Character gains +12 cost.<br><br><b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">You may trash 1 card from your hand:</b> Play up to 1 Character card with a cost of 2 or less from your trash.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Black"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"4000"
+],
+[
+"Subtipos",
+"Giant;Elbaph"
+],
+[
+"N.º",
+"EB05-047"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8115": {
+"slug": "nojiko-3",
+"number": "EB05-057",
+"code": "EB05-057",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">[Once Per Turn]</b> Give up to 1 rested DON!! card to 1 of your Leader or Character cards with the &quot;Special&quot; or &quot;Wisdom&quot; Attribute.<br><br><b class=\"fx-kw\">[Trigger]</b> If your have 2 or less Life cards, play up to 1 Character card with 6000 power or less and a <b class=\"fx-kw\">[Trigger]</b> from your hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"East Blue"
+],
+[
+"N.º",
+"EB05-057"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8116": {
+"slug": "hibari-3",
+"number": "EB05-027",
+"code": "EB05-027",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Draw 3 cards and trash 2 cards from your hand. Then, place up to 1 Character with a cost of 2 or less at the bottom of the owner&#x27;s deck.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Costo",
+"5"
+],
+[
+"Atributo",
+"Ranged"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Navy;SWORD"
+],
+[
+"N.º",
+"EB05-027"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8117": {
+"slug": "camie-7",
+"number": "EB05-012",
+"code": "EB05-012",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Rest up to 1 of your opponent&#x27;s Characters with a cost of 6 or less.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"3"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"Merfolk;Fish-Man Island"
+],
+[
+"N.º",
+"EB05-012"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8118": {
+"slug": "ms-father-s-day",
+"number": "EB05-044",
+"code": "EB05-044",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> If your Leader&#x27;s type includes &quot;Baroque Works&quot; and your opponent has a Character with a cost of 0, give your opponent&#x27;s Leader -1000 power during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Black"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Ranged"
+],
+[
+"Power",
+"2000"
+],
+[
+"Subtipos",
+"Baroque Works"
+],
+[
+"N.º",
+"EB05-044"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8119": {
+"slug": "boa-hancock-028",
+"number": "EB05-028",
+"code": "EB05-028",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> If your opponent has 9 or more cards in their hand, they trash 4 cards from their hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Kuja Pirates;The Seven Warlords of the Sea;Impel Down"
+],
+[
+"N.º",
+"EB05-028"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8120": {
+"slug": "black-maria-11",
+"number": "EB05-037",
+"code": "EB05-037",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Look at 3 cards from the top of your deck; reveal up to 1 {Animal Kingdom Pirates} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Purple"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"2000"
+],
+[
+"Subtipos",
+"Animal Kingdom Pirates"
+],
+[
+"N.º",
+"EB05-037"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8121": {
+"slug": "my-name-is-shirahoshi",
+"number": "EB05-020",
+"code": "EB05-020",
+"type": "Event",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Main]</b> <b class=\"fx-kw\">You may rest your Leader <b class=\"fx-kw\">[Shirahoshi]</b>:</b> Draw 2 cards.",
+"at": [
+[
+"Tipo",
+"Event"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"1"
+],
+[
+"Subtipos",
+"Merfolk;Fish-Man Island"
+],
+[
+"N.º",
+"EB05-020"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8122": {
+"slug": "shirahoshi-manga",
+"number": "EB05-014",
+"code": "EB05-014",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Look at 5 cards from the top of your deck; reveal up to a total of 2 <b class=\"fx-kw\">[Megalo]</b> or {Neptunian} type cards and add them to your hand. Then, trash the rest.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">You may rest this Character:</b> Up to 1 of your {Neptunian} type Characters with 6000 power or less gains <b class=\"fx-kw\">[Rush]</b> during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"Merfolk;Fish-Man Island"
+],
+[
+"N.º",
+"EB05-014"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8123": {
+"slug": "shirahoshi-9",
+"number": "EB05-014",
+"code": "EB05-014",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Look at 5 cards from the top of your deck; reveal up to a total of 2 <b class=\"fx-kw\">[Megalo]</b> or {Neptunian} type cards and add them to your hand. Then, trash the rest.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">You may rest this Character:</b> Up to 1 of your {Neptunian} type Characters with 6000 power or less gains <b class=\"fx-kw\">[Rush]</b> during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"Merfolk;Fish-Man Island"
+],
+[
+"N.º",
+"EB05-014"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8124": {
+"slug": "miss-buckingham-stussy-2",
+"number": "EB05-006",
+"code": "EB05-006",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">[Once Per Turn]</b> <b class=\"fx-kw\">You may add 1 card from the top of your Life cards to your hand:</b> Choose one:<br><br>• Give up to 1 Character +3000 power during this turn.<br><br>• Give up to 1 Character -4000 power during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"2000"
+],
+[
+"Subtipos",
+"Rocks Pirates"
+],
+[
+"N.º",
+"EB05-006"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8125": {
+"slug": "alvida-11",
+"number": "EB05-021",
+"code": "EB05-021",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Draw 2 cards and play up to 1 {Cross Guild} type Character card with a cost of 8 or less from your hand. Then, you cannot play Character cards during this turn.<br><br><b class=\"fx-kw\">[When Attacking]</b> Negate the effect of up to 1 of your opponent&#x27;s Characters during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Costo",
+"9"
+],
+[
+"Atributo",
+"Strike"
+],
+[
+"Power",
+"7000"
+],
+[
+"Subtipos",
+"Cross Guild"
+],
+[
+"N.º",
+"EB05-021"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8126": {
+"slug": "nami-055",
+"number": "EB05-055",
+"code": "EB05-055",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Your Turn]</b> <b class=\"fx-kw\">[On Play]</b> If your Leader has the &quot;Wisdom&quot; attribute, add up to 1 card from the top of your deck to the top of your Life cards.<br><br><b class=\"fx-kw\">[Trigger]</b> <b class=\"fx-kw\">You may trash 1 card from your hand:</b> If you have 2 or less Life cards, play this card.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"5"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Straw Hat Crew;East Blue"
+],
+[
+"N.º",
+"EB05-055"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8127": {
+"slug": "gloriosa-2",
+"number": "EB05-052",
+"code": "EB05-052",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "If you would take damage, you may trash this Character instead.<br><br><b class=\"fx-kw\">[Trigger]</b> Draw 2 cards and trash 1 card from your hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Amazon Lily;Rocks Pirates"
+],
+[
+"N.º",
+"EB05-052"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8128": {
+"slug": "yamato-12",
+"number": "EB05-046",
+"code": "EB05-046",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "If your opponent has a Character with 8000 base power or more, this Character gains <b class=\"fx-kw\">[Blocker]</b> and +3000 power.<br><br><b class=\"fx-kw\">[On Your Opponent&#x27;s Attack]</b> <b class=\"fx-kw\">You may trash 1 card from your hand:</b> If you have 10 or more cards in your trash, your Leader&#x27;s base power becomes 7000 during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Black"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Strike"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Land of Wano"
+],
+[
+"N.º",
+"EB05-046"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8129": {
+"slug": "nico-robin-016",
+"number": "EB05-016",
+"code": "EB05-016",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Your Turn]</b> <b class=\"fx-kw\">[On Play]</b> Play up to 1 Character card with a cost of 5 or less and the &quot;Wisdom&quot; attribute from your hand.<br><br><b class=\"fx-kw\">[Trigger]</b> Rest up to 1 of your opponent&#x27;s Characters with a cost of 6 or less.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"6"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Straw Hat Crew"
+],
+[
+"N.º",
+"EB05-016"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8130": {
+"slug": "sugar-4",
+"number": "EB05-034",
+"code": "EB05-034",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">DON!! -2:</b> If you have 7 or more DON!! cards on your field, give up to 1 of your opponent&#x27;s Characters-4000 power during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Purple"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"Donquixote Pirates"
+],
+[
+"N.º",
+"EB05-034"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8131": {
+"slug": "jewelry-bonney-13",
+"number": "EB05-001",
+"code": "EB05-001",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> If your Leader has the {Supernovas} type, draw 2 cards and play up to 2 Character cards with 2000 power or less from your hand.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">[Once Per Turn]</b> Give up to 1 of your opponent&#x27;s Leader or Characters with 6000 power or more-1000 power until the end of your opponent&#x27;s next End Phase.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"5"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"7000"
+],
+[
+"Subtipos",
+"Bonney Pirates;Supernovas"
+],
+[
+"N.º",
+"EB05-001"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8132": {
+"slug": "fight-and-die-with-me",
+"number": "EB05-009",
+"code": "EB05-009",
+"type": "Event",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Main]</b> All of your Characters with 4000 base power or less gain +1000 power until the end of your opponent&#x27;s next End Phase.<br><br><b class=\"fx-kw\">[Counter]</b> Your Leader gains +3000 power during this battle.",
+"at": [
+[
+"Tipo",
+"Event"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"1"
+],
+[
+"Subtipos",
+"Straw Hat Crew;East Blue"
+],
+[
+"N.º",
+"EB05-009"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8133": {
+"slug": "take-care-of-lilith",
+"number": "EB05-060",
+"code": "EB05-060",
+"type": "Event",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Main]</b> <b class=\"fx-kw\">You may trash 1 of your {Egghead} type Characters with a cost of 5 or more:</b> Add up to 1 card from the top of your deck to the top of your Life cards.<br><br><b class=\"fx-kw\">[Counter]</b> <b class=\"fx-kw\">You may turn 1 card from the top of your Life cards face-up:</b> Up to 1 of your Leader or Characters gains +4000 power during this battle.",
+"at": [
+[
+"Tipo",
+"Event"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"1"
+],
+[
+"Subtipos",
+"Scientist;Egghead"
+],
+[
+"N.º",
+"EB05-060"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8134": {
+"slug": "hedgehog-stinger",
+"number": "EB05-048",
+"code": "EB05-048",
+"type": "Event",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Main]</b> <b class=\"fx-kw\">You may rest 1 of your DON!! cards and K.O. 1 of<br>your Characters with a type including &quot;Baroque Works&quot;:</b> All of your opponent&#x27;s Characters with a cost of 0 cannot activate <b class=\"fx-kw\">[Blocker]</b> during this turn.<br><br><b class=\"fx-kw\">[Counter]</b> Your Leader gains +3000 power during this battle.",
+"at": [
+[
+"Tipo",
+"Event"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Black"
+],
+[
+"Costo",
+"1"
+],
+[
+"Subtipos",
+"Baroque Works"
+],
+[
+"N.º",
+"EB05-048"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8135": {
+"slug": "vinsmoke-reiju-6",
+"number": "EB05-031",
+"code": "EB05-031",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">DON!! -1:</b> If your Leader has the {The Vinsmoke Family} type, trash 10 cards from the top of your deck.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">You may trash this Character:</b> If your opponent has a Character with 8000 base power or more, add up to 4 DON!! cards as active from your DON!! deck.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Purple"
+],
+[
+"Costo",
+"5"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"The Vinsmoke Family;GERMA 66"
+],
+[
+"N.º",
+"EB05-031"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8136": {
+"slug": "perona-7",
+"number": "EB05-043",
+"code": "EB05-043",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On K.O.]</b> K.O. or rest up to 1 of your opponent&#x27;s Characters with a cost of 6 or less.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Black"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Thriller Bark Pirates"
+],
+[
+"N.º",
+"EB05-043"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8137": {
+"slug": "baby-5-8",
+"number": "EB05-004",
+"code": "EB05-004",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">You may reveal 2 Event cards from your hand:</b> Draw 2 cards.<br><br><b class=\"fx-kw\">[On K.O.]</b> Play up to 1 Character card with 6000 power or less from your hand rested.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Donquixote Pirates;Punk Hazard"
+],
+[
+"N.º",
+"EB05-004"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8138": {
+"slug": "rebecca-4",
+"number": "EB05-018",
+"code": "EB05-018",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Up to 1 of your opponent&#x27;s rested Characters with a cost of 6 or less will not become active in your opponent&#x27;s next Refresh Phase.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Slash"
+],
+[
+"Power",
+"1000"
+],
+[
+"Subtipos",
+"Dressrosa"
+],
+[
+"N.º",
+"EB05-018"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8139": {
+"slug": "little-sadi-4",
+"number": "EB05-024",
+"code": "EB05-024",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "If your Leader has the {Impel Down} type, this Character gains <b class=\"fx-kw\">[Blocker]</b> and +2 cost.<br><br><i>(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)</i>",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"Impel Down"
+],
+[
+"N.º",
+"EB05-024"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8140": {
+"slug": "atlas-5",
+"number": "EB05-050",
+"code": "EB05-050",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Look at 4 cards from the top of your deck; reveal up to 1 card with the &quot;Wisdom&quot; attribute and add it to your hand. Then, place the rest at the bottom of your deck in any order.<br><br><b class=\"fx-kw\">[Trigger]</b> Activate this card&#x27;s <b class=\"fx-kw\">[On Play]</b> effect.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"2000"
+],
+[
+"Subtipos",
+"Scientist;Egghead"
+],
+[
+"N.º",
+"EB05-050"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8141": {
+"slug": "nico-robin-010-heroine-leader",
+"number": "EB05-010",
+"code": "EB05-010",
+"type": "Leader",
+"rarity": "L",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Once Per Turn]</b> When one of your Characters with the &quot;Wisdom&quot; attribute and without <b class=\"fx-kw\">[Blocker]</b> is K.O.&#x27;d, add up to 1 card from the top of your deck to the top of your Life cards.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">[Once Per Turn]</b> Set up to 1 of your Characters with the &quot;Wisdom&quot; attribute and 6000 power or less as active.",
+"at": [
+[
+"Tipo",
+"Leader"
+],
+[
+"Rareza",
+"L"
+],
+[
+"Color",
+"Green;Yellow"
+],
+[
+"Vida",
+"4"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Straw Hat Crew"
+],
+[
+"N.º",
+"EB05-010"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8142": {
+"slug": "nami-055-kentaro-yabuki-gold-stamped",
+"number": "EB05-055",
+"code": "EB05-055",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Your Turn]</b> <b class=\"fx-kw\">[On Play]</b> If your Leader has the &quot;Wisdom&quot; attribute, add up to 1 card from the top of your deck to the top of your Life cards.<br><br><b class=\"fx-kw\">[Trigger]</b> <b class=\"fx-kw\">You may trash 1 card from your hand:</b> If you have 2 or less Life cards, play this card.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"5"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Straw Hat Crew;East Blue"
+],
+[
+"N.º",
+"EB05-055"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8143": {
+"slug": "take-care-everybody",
+"number": "EB05-030",
+"code": "EB05-030",
+"type": "Event",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Main]</b> If your Leader is <b class=\"fx-kw\">[Nami]</b>, return up to 1 Character with a cost of 5 or less to the owner&#x27;s hand.<br><b class=\"fx-kw\">[Counter]</b> Draw 1 card, and up to 1 of your Leader or Characters gains +1000 power during this turn.",
+"at": [
+[
+"Tipo",
+"Event"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Costo",
+"2"
+],
+[
+"Subtipos",
+"Straw Hat Crew;East Blue"
+],
+[
+"N.º",
+"EB05-030"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8144": {
+"slug": "special-hollow",
+"number": "EB05-049",
+"code": "EB05-049",
+"type": "Event",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Main]</b> <b class=\"fx-kw\">You may K.O. 1 of your {Thriller Bark Pirates} type Characters:</b> Give up to 1 of your opponent&#x27;s Characters -3 cost during this turn.<br><br><b class=\"fx-kw\">[Counter]</b> <b class=\"fx-kw\">You may K.O. 1 of your {Thriller Bark Pirates} type Characters:</b> Up to 1 of your Leader or Characters gains +4000 power during this battle.",
+"at": [
+[
+"Tipo",
+"Event"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Black"
+],
+[
+"Costo",
+"1"
+],
+[
+"Subtipos",
+"Thriller Bark Pirates"
+],
+[
+"N.º",
+"EB05-049"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8145": {
+"slug": "you-need-me-don-t-you",
+"number": "EB05-040",
+"code": "EB05-040",
+"type": "Event",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Main]</b> <b class=\"fx-kw\">You may return 1 of your active DON!! cards to your DON!! deck:</b> If your Leader has the {Donquixote Pirates} type, draw 3 cards and trash 1 card from your hand.<br><br><b class=\"fx-kw\">[Counter]</b> Your Leader gains +2000 power during this battle.",
+"at": [
+[
+"Tipo",
+"Event"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Purple"
+],
+[
+"Costo",
+"0"
+],
+[
+"Subtipos",
+"Donquixote Pirates"
+],
+[
+"N.º",
+"EB05-040"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8146": {
+"slug": "miss-buckingham-stussy-sp",
+"number": "EB05-006",
+"code": "EB05-006",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">[Once Per Turn]</b> <b class=\"fx-kw\">You may add 1 card from the top of your Life cards to your hand:</b> Choose one:<br><br>• Give up to 1 Character +3000 power during this turn.<br><br>• Give up to 1 Character -4000 power during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"2000"
+],
+[
+"Subtipos",
+"Rocks Pirates"
+],
+[
+"N.º",
+"EB05-006"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8147": {
+"slug": "vinsmoke-reiju-sp-3",
+"number": "EB05-031",
+"code": "EB05-031",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">DON!! -1:</b> If your Leader has the {The Vinsmoke Family} type, trash 10 cards from the top of your deck.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">You may trash this Character:</b> If your opponent has a Character with 8000 base power or more, add up to 4 DON!! cards as active from your DON!! deck.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Purple"
+],
+[
+"Costo",
+"5"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"The Vinsmoke Family;GERMA 66"
+],
+[
+"N.º",
+"EB05-031"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8148": {
+"slug": "i-choose-to-open-this-country-to-the-world-i-want-to-fight-on-your-side",
+"number": "EB05-019",
+"code": "EB05-019",
+"type": "Event",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Counter]</b> <b class=\"fx-kw\">You may rest 1 of your cards:</b> Up to 1 of your {Land of Wano} type Leader or Characters gains +4000 power during this battle.<br><br><b class=\"fx-kw\">[Trigger]</b> If your opponent has 3 or less Life cards, play up to 1 {Land of Wano} type Character card with 6000 power or less from your hand.",
+"at": [
+[
+"Tipo",
+"Event"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"1"
+],
+[
+"Subtipos",
+"Land of Wano"
+],
+[
+"N.º",
+"EB05-019"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8149": {
+"slug": "boa-hancock-st17-004-sp",
+"number": "ST17-004",
+"code": "ST17-004",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Blocker]</b> <i>(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)</i><br><br><br><b class=\"fx-kw\">[On Play]</b> Look at 3 cards from the top of your deck and place them at the top or bottom of your deck in any order. Then, give up to 1 rested DON!! card to 1 of your &quot;The Seven Warlords of the Sea&quot; type Leader or Character cards.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Kuja Pirates;The Seven Warlords of the Sea"
+],
+[
+"N.º",
+"ST17-004"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8150": {
+"slug": "gloriosa-super-rare-alternate-art",
+"number": "EB05-052",
+"code": "EB05-052",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "If you would take damage, you may trash this Character instead.<br><br><b class=\"fx-kw\">[Trigger]</b> Draw 2 cards and trash 1 card from your hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Amazon Lily;Rocks Pirates"
+],
+[
+"N.º",
+"EB05-052"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8151": {
+"slug": "charlotte-pudding-op17-109-sp",
+"number": "OP17-109",
+"code": "OP17-109",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">You may trash 1 card with a <b class=\"fx-kw\">[Trigger]</b> from your hand:</b> Draw 3 cards.<br><br><b class=\"fx-kw\">[Trigger]</b> Look at 5 cards from the top of your deck; reveal up to 1 {Big Mom Pirates} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"3"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"4000"
+],
+[
+"Subtipos",
+"Big Mom Pirates"
+],
+[
+"N.º",
+"OP17-109"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8152": {
+"slug": "luffy-now-s-your-chance",
+"number": "EB05-008",
+"code": "EB05-008",
+"type": "Event",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Main]</b> <b class=\"fx-kw\">You may give 1 active DON!! card to 1 of your Leader and reveal 2 red Event cards from your hand:</b> Give up to 1 of your opponent&#x27;s rested Characters -7000 power during this turn.<br><br><b class=\"fx-kw\">[Counter]</b> If you have no Characters with a cost of 5 or more, up to 1 of your Leader or up to 1 of your Characters gains +4000 power during this battle.",
+"at": [
+[
+"Tipo",
+"Event"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"1"
+],
+[
+"Subtipos",
+"Kuja Pirates;The Seven Warlords of the Sea"
+],
+[
+"N.º",
+"EB05-008"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8153": {
+"slug": "charlotte-pudding-14",
+"number": "EB05-059",
+"code": "EB05-059",
+"type": "Event",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Main]</b> Draw 1 card, and all of your Characters with 4000 base power and the {Big Mom Pirates} type cannot be K.O.&#x27;d in battle until the end of your opponent&#x27;s next End Phase.<br><br><b class=\"fx-kw\">[Trigger]</b> Draw 1 card and play up to 1 Character card with 4000 power and a <b class=\"fx-kw\">[Trigger]</b> from your hand.",
+"at": [
+[
+"Tipo",
+"Event"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"1"
+],
+[
+"Subtipos",
+"Big Mom Pirates"
+],
+[
+"N.º",
+"EB05-059"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8154": {
+"slug": "perona-op14-033-sp",
+"number": "OP14-033",
+"code": "OP14-033",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Up to 2 of your opponent&#x27;s Characters with a cost of 5 or less cannot be rested until the end of your opponent&#x27;s next End Phase.<br><br><b class=\"fx-kw\">[On K.O.]</b> <b class=\"fx-kw\">You may rest 1 of your cards:</b> Play up to 1 green Character card with a cost of 5 or less from your hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"5"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Thriller Bark Pirates;Muggy Kingdom"
+],
+[
+"N.º",
+"OP14-033"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8155": {
+"slug": "gerd-op17-081-sp",
+"number": "OP17-081",
+"code": "OP17-081",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "If your Leader has the {Elbaph} type, this Character gains +12 cost.<br><br><b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">You may trash 1 card from your hand:</b> Add up to 1 Character card with a cost of 8 or less other than <b class=\"fx-kw\">[Gerd]</b> from your trash to your hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Black"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Slash"
+],
+[
+"Power",
+"3000"
+],
+[
+"Subtipos",
+"Giant;New Giant Pirates;Elbaph"
+],
+[
+"N.º",
+"OP17-081"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8156": {
+"slug": "nami-061-alternate-art",
+"number": "EB05-061",
+"code": "EB05-061",
+"type": "Character",
+"rarity": "SEC",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Once Per Turn]</b> If one of your Characters with 6000 base power or less would be removed from the field by your opponent, you may add 1 card from the top of your Life cards to your hand instead.<br><br><b class=\"fx-kw\">[On Play]</b> Play up to 1 red Character card with a cost of 2 or less from your hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SEC"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"3"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"4000"
+],
+[
+"Subtipos",
+"Straw Hat Crew"
+],
+[
+"N.º",
+"EB05-061"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8157": {
+"slug": "black-maria-alternate-art",
+"number": "EB05-037",
+"code": "EB05-037",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Look at 3 cards from the top of your deck; reveal up to 1 {Animal Kingdom Pirates} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Purple"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"2000"
+],
+[
+"Subtipos",
+"Animal Kingdom Pirates"
+],
+[
+"N.º",
+"EB05-037"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8158": {
+"slug": "nojiko-alternate-art",
+"number": "EB05-057",
+"code": "EB05-057",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">[Once Per Turn]</b> Give up to 1 rested DON!! card to 1 of your Leader or Character cards with the &quot;Special&quot; or &quot;Wisdom&quot; Attribute.<br><br><b class=\"fx-kw\">[Trigger]</b> If your have 2 or less Life cards, play up to 1 Character card with 6000 power or less and a <b class=\"fx-kw\">[Trigger]</b> from your hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"East Blue"
+],
+[
+"N.º",
+"EB05-057"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8159": {
+"slug": "nico-robin-016-super-rare-alternate-art",
+"number": "EB05-016",
+"code": "EB05-016",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Your Turn]</b> <b class=\"fx-kw\">[On Play]</b> Play up to 1 Character card with a cost of 5 or less and the &quot;Wisdom&quot; attribute from your hand.<br><br><b class=\"fx-kw\">[Trigger]</b> Rest up to 1 of your opponent&#x27;s Characters with a cost of 6 or less.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"6"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Straw Hat Crew"
+],
+[
+"N.º",
+"EB05-016"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8160": {
+"slug": "jewelry-bonney-super-rare-alternate-art",
+"number": "EB05-001",
+"code": "EB05-001",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> If your Leader has the {Supernovas} type, draw 2 cards and play up to 2 Character cards with 2000 power or less from your hand.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">[Once Per Turn]</b> Give up to 1 of your opponent&#x27;s Leader or Characters with 6000 power or more-1000 power until the end of your opponent&#x27;s next End Phase.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"5"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"7000"
+],
+[
+"Subtipos",
+"Bonney Pirates;Supernovas"
+],
+[
+"N.º",
+"EB05-001"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8161": {
+"slug": "boa-hancock-028-alternate-art",
+"number": "EB05-028",
+"code": "EB05-028",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> If your opponent has 9 or more cards in their hand, they trash 4 cards from their hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Kuja Pirates;The Seven Warlords of the Sea;Impel Down"
+],
+[
+"N.º",
+"EB05-028"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8162": {
+"slug": "perona-alternate-art-2",
+"number": "EB05-043",
+"code": "EB05-043",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On K.O.]</b> K.O. or rest up to 1 of your opponent&#x27;s Characters with a cost of 6 or less.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Black"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Thriller Bark Pirates"
+],
+[
+"N.º",
+"EB05-043"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8163": {
+"slug": "yamato-super-rare-alternate-art",
+"number": "EB05-046",
+"code": "EB05-046",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "If your opponent has a Character with 8000 base power or more, this Character gains <b class=\"fx-kw\">[Blocker]</b> and +3000 power.<br><br><b class=\"fx-kw\">[On Your Opponent&#x27;s Attack]</b> <b class=\"fx-kw\">You may trash 1 card from your hand:</b> If you have 10 or more cards in your trash, your Leader&#x27;s base power becomes 7000 during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Black"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Strike"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Land of Wano"
+],
+[
+"N.º",
+"EB05-046"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8164": {
+"slug": "sugar-super-rare-alternate-art",
+"number": "EB05-034",
+"code": "EB05-034",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">DON!! -2:</b> If you have 7 or more DON!! cards on your field, give up to 1 of your opponent&#x27;s Characters-4000 power during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Purple"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"Donquixote Pirates"
+],
+[
+"N.º",
+"EB05-034"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8165": {
+"slug": "rebecca-alternate-art-2",
+"number": "EB05-018",
+"code": "EB05-018",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Up to 1 of your opponent&#x27;s rested Characters with a cost of 6 or less will not become active in your opponent&#x27;s next Refresh Phase.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Slash"
+],
+[
+"Power",
+"1000"
+],
+[
+"Subtipos",
+"Dressrosa"
+],
+[
+"N.º",
+"EB05-018"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8166": {
+"slug": "shirahoshi-super-rare-alternate-art",
+"number": "EB05-014",
+"code": "EB05-014",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Look at 5 cards from the top of your deck; reveal up to a total of 2 <b class=\"fx-kw\">[Megalo]</b> or {Neptunian} type cards and add them to your hand. Then, trash the rest.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">You may rest this Character:</b> Up to 1 of your {Neptunian} type Characters with 6000 power or less gains <b class=\"fx-kw\">[Rush]</b> during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"0"
+],
+[
+"Subtipos",
+"Merfolk;Fish-Man Island"
+],
+[
+"N.º",
+"EB05-014"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8167": {
+"slug": "boa-hancock-op14-041-heroine-leader",
+"number": "OP14-041",
+"code": "OP14-041",
+"type": "Leader",
+"rarity": "L",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Opponent&#x27;s Turn]</b> When you play a Character, draw 1 card.<br><br><b class=\"fx-kw\">[DON!!x1]</b> <b class=\"fx-kw\">[Once Per Turn]</b> When one of your {Amazon Lily} or {Kuja Pirates} type Characters with 5000 base power or more is K.O.&#x27;d add up to 1 card from the top of your opponent&#x27;s Life cards to the owner&#x27;s hand.",
+"at": [
+[
+"Tipo",
+"Leader"
+],
+[
+"Rareza",
+"L"
+],
+[
+"Color",
+"Blue;Yellow"
+],
+[
+"Vida",
+"4"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Kuja Pirates;The Seven Warlords of the Sea"
+],
+[
+"N.º",
+"OP14-041"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8168": {
+"slug": "shirahoshi-op11-022-heroine-leader",
+"number": "OP11-022",
+"code": "OP11-022",
+"type": "Leader",
+"rarity": "L",
+"domains": "",
+"d": {
+"fx": "This Leader cannot attack.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">[Once Per Turn]</b> <b class=\"fx-kw\">You may rest 1 of your DON!! cards and turn 1 card from the top of your Life cards face-up:</b> Play up to 1 &quot;Neptunian&quot; type Character card or &quot;Megalo&quot; with a cost equal to or less than the number of DON!! cards on your field from your hand.",
+"at": [
+[
+"Tipo",
+"Leader"
+],
+[
+"Rareza",
+"L"
+],
+[
+"Color",
+"Green;Yellow"
+],
+[
+"Vida",
+"5"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Merfolk;Fish-Man Island"
+],
+[
+"N.º",
+"OP11-022"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8169": {
+"slug": "nefeltari-vivi-eb03-001-heroine-leader",
+"number": "EB03-001",
+"code": "EB03-001",
+"type": "Leader",
+"rarity": "L",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Once Per Turn]</b> If your Character with a base cost of 4 or more would be K.O.&#x27;d, you may trash 1 card from your hand instead.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">You may rest this Leader:</b> Give up to 1 of your opponent&#x27;s Characters 2000 power during this turn. Then, up to 1 of your Characters without a <b class=\"fx-kw\">[When Attacking]</b> effect gains <b class=\"fx-kw\">[Rush]</b> during this turn.",
+"at": [
+[
+"Tipo",
+"Leader"
+],
+[
+"Rareza",
+"L"
+],
+[
+"Color",
+"Blue;Red"
+],
+[
+"Vida",
+"4"
+],
+[
+"Atributo",
+"Slash"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Alabasta"
+],
+[
+"N.º",
+"EB03-001"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8170": {
+"slug": "nami-op11-041-heroine-leader",
+"number": "OP11-041",
+"code": "OP11-041",
+"type": "Leader",
+"rarity": "L",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Your Turn]</b> <b class=\"fx-kw\">[Once Per Turn]</b> This effect can be activated when a card is removed from your or your opponent&#x27;s Life cards. If you have 7 or less cards in your hand, draw 1 card.<br><br><b class=\"fx-kw\">[DON!! x1]</b> <b class=\"fx-kw\">[On Your Opponent&#x27;s Attack]</b> <b class=\"fx-kw\">[Once Per Turn]</b> <b class=\"fx-kw\">You may trash 1 card from your hand:</b> This Leader gains +2000 power during this turn.",
+"at": [
+[
+"Tipo",
+"Leader"
+],
+[
+"Rareza",
+"L"
+],
+[
+"Color",
+"Blue;Yellow"
+],
+[
+"Vida",
+"4"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Straw Hat Crew"
+],
+[
+"N.º",
+"OP11-041"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8171": {
+"slug": "don-card-alternate-art-12",
+"number": "",
+"code": "",
+"type": "DON!!",
+"rarity": "DON!!",
+"domains": "",
+"d": {
+"fx": "Your Turn +1000",
+"at": [
+[
+"Tipo",
+"DON!!"
+],
+[
+"Rareza",
+"DON!!"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8172": {
+"slug": "pasia",
+"number": "EB05-003",
+"code": "EB05-003",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"3000"
+],
+[
+"Subtipos",
+"Sabaody Archipelago"
+],
+[
+"N.º",
+"EB05-003"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8173": {
+"slug": "tashigi-13",
+"number": "EB05-015",
+"code": "EB05-015",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Green"
+],
+[
+"Costo",
+"5"
+],
+[
+"Atributo",
+"Slash"
+],
+[
+"Power",
+"7000"
+],
+[
+"Subtipos",
+"Navy;East Blue"
+],
+[
+"N.º",
+"EB05-015"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8174": {
+"slug": "hina-8",
+"number": "EB05-026",
+"code": "EB05-026",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Costo",
+"7"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"8000"
+],
+[
+"Subtipos",
+"Navy"
+],
+[
+"N.º",
+"EB05-026"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8175": {
+"slug": "kimono-sleeve-cage",
+"number": "EB05-029",
+"code": "EB05-029",
+"type": "Event",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Main]</b> <b class=\"fx-kw\">You may trash 1 card from your hand:</b> Negate the effect of up to 1 of your opponent&#x27;s Characters with a cost of 6 or less during this turn, and return it to the owner&#x27;s hand.",
+"at": [
+[
+"Tipo",
+"Event"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Costo",
+"5"
+],
+[
+"Subtipos",
+"Navy"
+],
+[
+"N.º",
+"EB05-029"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8176": {
+"slug": "ulti-11",
+"number": "EB05-032",
+"code": "EB05-032",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Purple"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Strike"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Animal Kingdom Pirates"
+],
+[
+"N.º",
+"EB05-032"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8177": {
+"slug": "nico-robin-033-3",
+"number": "EB05-033",
+"code": "EB05-033",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> If your Leader has the {Straw Hat Crew} type and the number of DON!! cards on your field is at least 6 less than the number on your opponent&#x27;s field, draw 3 cards and trash 2 cards from your hand. Then, add up to 4 DON!! cards as rested from your DON!! deck.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Purple"
+],
+[
+"Costo",
+"1"
+],
+[
+"Atributo",
+"Strike"
+],
+[
+"Power",
+"2000"
+],
+[
+"Subtipos",
+"Straw Hat Crew"
+],
+[
+"N.º",
+"EB05-033"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8178": {
+"slug": "pink-hornet",
+"number": "EB05-039",
+"code": "EB05-039",
+"type": "Event",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Main]</b> <b class=\"fx-kw\">DON!! 1:</b> If your Leader has the {The Vinsmoke Family} type, give up to 1 of your opponent&#x27;s Characters 4000 power during this turn.<br><b class=\"fx-kw\">[Counter]</b> <b class=\"fx-kw\">DON!! 1:</b> Your Leader gains +4000 power during this battle.",
+"at": [
+[
+"Tipo",
+"Event"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Purple"
+],
+[
+"Costo",
+"1"
+],
+[
+"Subtipos",
+"The Vinsmoke Family;GERMA 66"
+],
+[
+"N.º",
+"EB05-039"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8179": {
+"slug": "koala-15",
+"number": "EB05-041",
+"code": "EB05-041",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Black"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Strike"
+],
+[
+"Power",
+"4000"
+],
+[
+"Subtipos",
+"Revolutionary Army;Dressrosa"
+],
+[
+"N.º",
+"EB05-041"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8180": {
+"slug": "charlotte-praline-5",
+"number": "EB05-053",
+"code": "EB05-053",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[When Attacking]</b> <b class=\"fx-kw\">[Once Per Turn]</b> If your opponent has 9 or more cards in their hand, add up to 1 card from your hand to the top of your Life cards.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"The Sun Pirates;Merfolk;Fish-Man Island"
+],
+[
+"N.º",
+"EB05-053"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8181": {
+"slug": "bell-mere-4",
+"number": "EB05-058",
+"code": "EB05-058",
+"type": "Character",
+"rarity": "C",
+"domains": "",
+"d": {
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"C"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Ranged"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Former Navy;East Blue"
+],
+[
+"N.º",
+"EB05-058"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8182": {
+"slug": "nami-061",
+"number": "EB05-061",
+"code": "EB05-061",
+"type": "Character",
+"rarity": "SEC",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Once Per Turn]</b> If one of your Characters with 6000 base power or less would be removed from the field by your opponent, you may add 1 card from the top of your Life cards to your hand instead.<br><b class=\"fx-kw\">[On Play]</b> Play up to 1 red Character card with a cost of 2 or less from your hand.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SEC"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"3"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"4000"
+],
+[
+"Subtipos",
+"Straw Hat Crew"
+],
+[
+"N.º",
+"EB05-061"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8183": {
+"slug": "miss-buckingham-stussy-super-rare-alternate-art",
+"number": "EB05-006",
+"code": "EB05-006",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">[Once Per Turn]</b> <b class=\"fx-kw\">You may add 1 card from the top of your Life cards to your hand:</b> Choose one:<br><br>• Give up to 1 Character +3000 power during this turn.<br><br>• Give up to 1 Character -4000 power during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"2"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"2000"
+],
+[
+"Subtipos",
+"Rocks Pirates"
+],
+[
+"N.º",
+"EB05-006"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8184": {
+"slug": "nami-055-kentaro-yabuki",
+"number": "EB05-055",
+"code": "EB05-055",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Your Turn]</b> <b class=\"fx-kw\">[On Play]</b> If your Leader has the &quot;Wisdom&quot; attribute, add up to 1 card from the top of your deck to the top of your Life cards.<br><br><b class=\"fx-kw\">[Trigger]</b> <b class=\"fx-kw\">You may trash 1 card from your hand:</b> If you have 2 or less Life cards, play this card.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"5"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Straw Hat Crew;East Blue"
+],
+[
+"N.º",
+"EB05-055"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8185": {
+"slug": "nico-robin-010-super-leader-alternate-art",
+"number": "EB05-010",
+"code": "EB05-010",
+"type": "Leader",
+"rarity": "L",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Once Per Turn]</b> When one of your Characters with the &quot;Wisdom&quot; attribute and without <b class=\"fx-kw\">[Blocker]</b> is K.O.&#x27;d, add up to 1 card from the top of your deck to the top of your Life cards.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">[Once Per Turn]</b> Set up to 1 of your Characters with the &quot;Wisdom&quot; attribute and 6000 power or less as active.",
+"at": [
+[
+"Tipo",
+"Leader"
+],
+[
+"Rareza",
+"L"
+],
+[
+"Color",
+"Green;Yellow"
+],
+[
+"Vida",
+"4"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Straw Hat Crew"
+],
+[
+"N.º",
+"EB05-010"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8186": {
+"slug": "baby-5-alternate-art",
+"number": "EB05-004",
+"code": "EB05-004",
+"type": "Character",
+"rarity": "R",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> <b class=\"fx-kw\">You may reveal 2 Event cards from your hand:</b> Draw 2 cards.<br><br><b class=\"fx-kw\">[On K.O.]</b> Play up to 1 Character card with 6000 power or less from your hand rested.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"R"
+],
+[
+"Color",
+"Red"
+],
+[
+"Costo",
+"4"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Donquixote Pirates;Punk Hazard"
+],
+[
+"N.º",
+"EB05-004"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8187": {
+"slug": "alvida-super-rare-alternate-art",
+"number": "EB05-021",
+"code": "EB05-021",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[On Play]</b> Draw 2 cards and play up to 1 {Cross Guild} type Character card with a cost of 8 or less from your hand. Then, you cannot play Character cards during this turn.<br><br><b class=\"fx-kw\">[When Attacking]</b> Negate the effect of up to 1 of your opponent&#x27;s Characters during this turn.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Costo",
+"9"
+],
+[
+"Atributo",
+"Strike"
+],
+[
+"Power",
+"7000"
+],
+[
+"Subtipos",
+"Cross Guild"
+],
+[
+"N.º",
+"EB05-021"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8188": {
+"slug": "nami-055-super-rare-alternate-art",
+"number": "EB05-055",
+"code": "EB05-055",
+"type": "Character",
+"rarity": "SR",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Your Turn]</b> <b class=\"fx-kw\">[On Play]</b> If your Leader has the &quot;Wisdom&quot; attribute, add up to 1 card from the top of your deck to the top of your Life cards.<br><br><b class=\"fx-kw\">[Trigger]</b> <b class=\"fx-kw\">You may trash 1 card from your hand:</b> If you have 2 or less Life cards, play this card.",
+"at": [
+[
+"Tipo",
+"Character"
+],
+[
+"Rareza",
+"SR"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Costo",
+"5"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"6000"
+],
+[
+"Subtipos",
+"Straw Hat Crew;East Blue"
+],
+[
+"N.º",
+"EB05-055"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8189": {
+"slug": "jewelry-bonney-100-heroine-leader",
+"number": "OP13-100",
+"code": "OP13-100",
+"type": "Leader",
+"rarity": "L",
+"domains": "",
+"d": {
+"fx": "<b class=\"fx-kw\">[Your Turn]</b> <b class=\"fx-kw\">[Once Per Turn]</b> This effect can be activated when you play a Character with a <b class=\"fx-kw\">[Trigger]</b>. Give up to 2 rested DON!! cards to 1 of your Leader or Character cards.",
+"at": [
+[
+"Tipo",
+"Leader"
+],
+[
+"Rareza",
+"L"
+],
+[
+"Color",
+"Yellow"
+],
+[
+"Vida",
+"5"
+],
+[
+"Atributo",
+"Special"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Bonney Pirates;Egghead"
+],
+[
+"N.º",
+"OP13-100"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8190": {
+"slug": "rebecca-op15-039-heroine-leader",
+"number": "OP15-039",
+"code": "OP15-039",
+"type": "Leader",
+"rarity": "L",
+"domains": "",
+"d": {
+"fx": "This Leader cannot attack.<br><br><b class=\"fx-kw\">[Activate: Main]</b> <b class=\"fx-kw\">You may rest this Leader and return 1 of your {Dressrosa} type Characters to the owner&#x27;s hand:</b> Play up to 1 {Dressrosa} type Character card with a cost of 3 from your hand.",
+"at": [
+[
+"Tipo",
+"Leader"
+],
+[
+"Rareza",
+"L"
+],
+[
+"Color",
+"Blue"
+],
+[
+"Vida",
+"5"
+],
+[
+"Atributo",
+"Wisdom"
+],
+[
+"Power",
+"5000"
+],
+[
+"Subtipos",
+"Dressrosa"
+],
+[
+"N.º",
+"OP15-039"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
+},
+"8191": {
+"slug": "don-card-6",
+"number": "",
+"code": "",
+"type": "DON!!",
+"rarity": "DON!!",
+"domains": "",
+"d": {
+"fx": "Your Turn +1000",
+"at": [
+[
+"Tipo",
+"DON!!"
+],
+[
+"Rareza",
+"DON!!"
+],
+[
+"Condición",
+"Near Mint"
+]
+]
+}
 }
 }

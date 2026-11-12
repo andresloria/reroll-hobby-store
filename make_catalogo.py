@@ -49,12 +49,14 @@ OP_SET_CODES = {
     "Extra Booster: Memorial Collection": "EB01",
     "Extra Booster: Anime 25th Collection": "EB02",
     "Extra Booster: One Piece Heroines Edition": "EB03",
+    "Extra Booster: One Piece Heroines Edition Vol. 2": "EB05",
 }
 # nombre a mostrar cuando el de TCGplayer es redundante con el código
 OP_SET_NAMES = {
     "Extra Booster: Memorial Collection": "Memorial Collection",
     "Extra Booster: Anime 25th Collection": "Anime 25th Collection",
     "Extra Booster: One Piece Heroines Edition": "One Piece Heroines Edition",
+    "Extra Booster: One Piece Heroines Edition Vol. 2": "One Piece Heroines Edition Vol. 2",
 }
 def set_label(key, name):
     if key == "one-piece" and name in OP_SET_CODES:
