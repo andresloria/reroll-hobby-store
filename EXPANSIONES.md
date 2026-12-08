@@ -40,6 +40,17 @@ Genera `catalogo/riftbound.json` (liviano, lo carga el panel) y
 
 **Verificar** que el set nuevo salga en la lista de sets que imprime el script.
 
+### ⚠️ No refrescar todo el caché (aprendido con Radiance y OP18)
+
+- **One Piece:** TCGplayer renombró 45 sets («The Time of Battle» → «OP16: The Time of Battle»,
+  «EB03: Extra Booster One Piece Heroines Edition»…). Si se borra `one-piece_groups.json`, los
+  nombres dejan de coincidir con `OP_SET_CODES` y con los de la tienda. Agregar al archivo **solo el
+  grupo nuevo** y borrar `one-piece_<groupId>_*` si ese set ya se había bajado en preventa.
+- **Riftbound:** al regenerar, Vendetta pierde las imágenes de Riot y el panel ya no reconoce sus
+  cartas. Generar, tomar **solo las entradas del set nuevo** y sumarlas al `catalogo/riftbound.json`
+  y `riftbound_rich.json` que están en git.
+- Comparar siempre contra `git show HEAD:catalogo/<juego>.json`: solo debe haber agregados.
+
 ### Imágenes: Riot vs TCGplayer
 - Los sets con CSV en `Riftbound_Cards/<Set>/` usan las **imágenes de Riot**
   (cruce por número+set) — así el panel reconoce por `img` las cartas que ya

@@ -43,7 +43,7 @@ OP_SET_CODES = {
     "A Fist of Divine Speed": "OP11", "Legacy of the Master": "OP12",
     "Carrying On His Will": "OP13", "The Azure Sea's Seven": "OP14",
     "Adventure on Kami's Island": "OP15", "The Time of Battle": "OP16",
-    "The World's Strongest Warriors": "OP17",
+    "The World's Strongest Warriors": "OP17", "The Dominance of God": "OP18",
     # Extra Boosters: el nombre de TCGplayer ya trae "Extra Booster:" adelante,
     # así que se renombra abajo para no quedar "EB02: Extra Booster: ..."
     "Extra Booster: Memorial Collection": "EB01",

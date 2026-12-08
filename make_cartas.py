@@ -222,6 +222,8 @@ def build():
         if setcode: base_parts.append(setcode)
         if num: base_parts.append(str(num).zfill(3))
         slug = "-".join(base_parts)
+        # el nº puede traer "171*" (firmadas) o espacios ("T02 "): inválidos en archivo/URL
+        slug = re.sub(r"[^A-Za-z0-9-]", "", slug)
         if slug in used:                       # colisión (misma carta, otra condición)
             used[slug] += 1
             slug = f"{slug}-{used[slug]}"

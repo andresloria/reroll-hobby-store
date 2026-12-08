@@ -8,6 +8,13 @@ Repo: `github.com/andresloria/reroll-hobby-store` · LIVE en rerollhobbystore.co
 
 ---
 
+## 2026-12-07 (24) — Radiance y OP18 a la tienda + estudio de compras
+- **30 nov:** precios al mercado (2.982 cambios). Las caídas de Baited Hook, Zhonya's y Brynhir fueron por los baneos de Riftbound vigentes desde el 23 nov.
+- **Riftbound Radiance** (salió 2026-10-23): 234 cartas a stock 0. Faltan 12 firmadas que TCGplayer todavía no tiene con foto. **OP18: The Dominance of God** (2026-11-20): 163 cartas a stock 0.
+- **Trampas del catálogo** (detalle en EXPANSIONES.md §1): TCGplayer renombró 45 sets de One Piece, y regenerar Riftbound le quita a Vendetta las fotos de Riot.
+- `make_cartas.py`: los números con `*` (firmadas) o espacios rompían el nombre del archivo; ahora se limpian. Ninguna URL vieja cambió.
+- **Pendiente:** `check_precios.py` no actualiza las Showcase de Origins/Spiritforged/Unleashed, las promos ni las de nombre con paréntesis en Vendetta. Hay precios congelados en cartas con stock (Diana Overnumbered, Rengar promo, Vex alt art, Sett alt art…). Se pueden cruzar por número de coleccionista (`code` del CSV = `Number` de TCGplayer).
+
 ## 2026-11-12 (23) — Precios al mercado + EB05
 - **Precios:** primera corrida con el `agente-precios`. 3.057 cambios (One Piece 2.673, Riftbound 384); neto en el inventario con stock −₡7.700. Marco (SP) y Hibari (Treasure Cup) no coincidían con TCGplayer en vivo → se les puso el precio en vivo (₡625.000 y ₡140.000).
 - **EB05: One Piece Heroines Edition Vol. 2** (salió 2026-10-30): 98 cartas a stock 0 con fichas. No existe EB04 en TCGplayer. 41 cartas quedan en ₡100 y es correcto (valen $0,04–0,18 en vivo).
